@@ -1,4 +1,4 @@
-<!-- GitAds-Verify: REPLACE_WITH_GITADS_CODE -->
+<!-- GitAds-Verify: SRBOZ3AMXPG3MOZXDRKU3ZVGD94JYOS4 -->
 
 # Kubernetes Interview Questions
 
